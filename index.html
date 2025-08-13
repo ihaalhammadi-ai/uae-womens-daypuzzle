@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>UAE Women's Day Puzzle</title>
+  <script src="https://cdn.jsdelivr.net/gh/lo-th/Oimo.js@gh-pages/build/oimo.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/brunoimbrizi/jigsaw-puzzle/dist/jigsaw-puzzle.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #fce4ec;
+    }
+    h1 {
+      color: #880e4f;
+    }
+    #puzzle {
+      max-width: 90%;
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>UAE Women's Day Puzzle</h1>
+  <div id="puzzle"></div>
+
+  <script>
+    const puzzle = new JigsawPuzzle({
+      element: document.getElementById('puzzle'),
+      image: 'IMG_3355.jpeg', // استبدليها باسم الصورة اللي بتحمّلينها
+      rows: 4,
+      cols: 4
+    });
+  </script>
+</body>
+</html>
